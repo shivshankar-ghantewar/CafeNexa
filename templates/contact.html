@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <style>
+        .navbar {
+            position: fixed;
+            width: 100%;
+        }
+
+        #contact-container {
+            margin-left: 30px;
+        }
+
+        img {
+            height: 400px;
+            width: 400px;
+            transition: all 0.7;
+
+        }
+
+        img:hover {
+            box-shadow: 2px 2px 6px 2px rgb(184, 215, 13);
+        }
+
+        nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    padding: 10px 25px;
+}
+
+nav h1 {
+    margin: 0 auto 0 0;
+    font-size: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px 5px;
+    white-space: nowrap;
+    color: #0d6efd;
+    font-size: 20px;
+}
+    </style>
+</head>
+
+<body>
+
+    
+        {% include 'nav.html'%}
+    
+    <div style="float: left; ">
+         <h1 style="padding-top: 100px; margin-bottom: 10px;">Let's Connect</h1>
+        <img src="{{url_for('static',filename='images/contact.jfif')}}" alt="">
+    </div>
+    <div id="contact-container" style="display: flex; justify-content: center; align-items: center;padding-top: 400px; margin-right: 350px;" >
+       <div id="inner-container">
+        <h3 style="margin-top: 10px;"> Contact Information</h3>
+        <b>Address</b>: 123 Coffee Street, Nanded, Maharashtra <br>
+        <b>Phone</b>: +91 98765 43210 <br>
+        <b>Email</b>: hello@coffeecafe.com <br>
+        <b>Opening Hours</b>: 9:00 AM – 10:00 PM <br>
+       </div>
+    </div>
+</body>
+
+</html>
