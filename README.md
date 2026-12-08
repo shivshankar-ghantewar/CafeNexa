@@ -25,7 +25,7 @@ CafeNexa is a web-based Coffee Shop Management System designed to simplify and o
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/shivshankar-ghantewar/CafeNexa.git
 ```
 
 ### 2. Navigate to the project directory
