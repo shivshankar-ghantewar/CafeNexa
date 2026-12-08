@@ -1,17 +1,13 @@
 # ☕ CafeNexa – Coffee Shop Management System
 
-CafeNexa is a web-based Coffee Shop Management System designed to simplify and organize daily coffee shop operations. It provides a centralized platform to manage orders, menu items, inventory, customers, and sales.
+CafeNexa is a web-based Coffee Shop Management System developed using Python Flask. It provides a simple interface for managing member records and menu information.
 
 ## 🚀 Features
 
-- Dashboard with business statistics
-- Order management
-- Menu management
-- Inventory management
-- Customer management
-- Sales and revenue monitoring
-- Responsive user interface
-- Database integration
+- **Member Management:** Create, Read, Update, and Delete (CRUD) member records.
+- **Menu Management:** Manage coffee shop menu items.
+- **About Section:** Displays information about the coffee shop.
+- **View Data:** View stored records from the database.
 
 ## 🛠️ Technologies Used
 
@@ -20,7 +16,7 @@ CafeNexa is a web-based Coffee Shop Management System designed to simplify and o
 - **Database:** SQLite
 - **Template Engine:** Jinja2
 
-## 💻 Installation and Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
 
@@ -28,7 +24,7 @@ CafeNexa is a web-based Coffee Shop Management System designed to simplify and o
 git clone https://github.com/shivshankar-ghantewar/CafeNexa.git
 ```
 
-### 2. Navigate to the project directory
+### 2. Navigate to the project folder
 
 ```bash
 cd CafeNexa
@@ -40,7 +36,7 @@ cd CafeNexa
 python -m venv venv
 ```
 
-### 4. Activate the virtual environment
+### 4. Activate the environment
 
 Windows:
 
@@ -48,7 +44,7 @@ Windows:
 venv\Scripts\activate
 ```
 
-Linux / macOS:
+Linux:
 
 ```bash
 source venv/bin/activate
@@ -66,7 +62,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-### 7. Open in browser
+Open your browser:
 
 ```text
 http://127.0.0.1:5000/
@@ -74,10 +70,14 @@ http://127.0.0.1:5000/
 
 ## 🎯 Project Objective
 
-The objective of CafeNexa is to reduce manual work, improve operational efficiency, and provide an organized solution for managing coffee shop activities.
+The objective of CafeNexa is to simplify basic coffee shop management through a user-friendly web application with database-driven member and menu management.
 
 ## 👨‍💻 Developer
 
-Developed as a web development project.
+**Shivshankar C. Ghantewar**
 
-**CafeNexa – Brewing Better Coffee Shop Management.**
+GitHub: https://github.com/shivshankar-ghantewar
+
+---
+
+**CafeNexa – Your Coffee Shop Management Solution.**
